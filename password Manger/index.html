@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password Manager app</title>
+    <link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- navbar -->
+     <div class="navbar">
+        <ul>
+             <div class="logo"></div>
+            <li>
+                Home
+            </li>
+            <li>
+                About us
+            </li>
+            <li>
+                Contact us
+            </li>
+        </ul>
+     </div>
+
+    <div>
+        <h2>Welcome</h2>
+    </div>
+    <!-- all pass Main -->
+
+    <div class="input-div">
+        <div class="input-app-name">
+            App Name:- <input id="name" type="text" placeholder="Enter App Name" required>
+        </div>
+
+        <div class="password-div">
+            App password:- <input id="pass" type="password"
+            placeholder="Enter Password" required>
+        </div>
+
+        <button id="save-btn">Save in Your directory  </button>
+    </div>
+
+
+<div class="all-directory">
+    <details>
+        <summary>
+            All Password Here ! 
+        </summary>
+        <table>
+    <tr>
+         <th>
+        S.No
+    </th>
+    <th>
+        App Name 
+    </th>
+    <th>
+        Password
+    </th>
+    </tr>
+</table>
+    </details>
+</div>
+
+<footer>
+    <div class="foot-link">
+        <p>
+            Privacy
+        </p>
+        <P>
+            Security
+        </P>
+    </div>
+    <p id="Reach">
+        Reach Out us
+    </p>
+
+    <div class="parnet-name">
+        <p>2025 Parobut.com</p>
+    </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
